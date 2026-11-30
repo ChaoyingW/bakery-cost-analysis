@@ -39,4 +39,16 @@ Every product sells well above its break-even point, so all four make a profit. 
 - `Lesson_20_read_csv.py`: the same analysis, reading data from `bakery_data.csv`
 - `Lesson_21_break_even.py`: calculates break-even units for each product and draws a comparison chart
 - `bakery_data.csv`: made-up sample data
+- `bakery_cost.xlsx`: Excel version with formulas, break-even columns and chart
+
+ ## Excel Version
+
+The same analysis is also done in Excel: `bakery_cost.xlsx` (sample data).
+
+- Formula columns: total cost, unit cost, profit per unit, total profit
+- Break-even columns: fixed cost, variable cost per unit, margin per unit, break-even units
+- Chart: Total Profit by Product
+- Results match the Python version
+
+Made with free Excel for the web.
   
